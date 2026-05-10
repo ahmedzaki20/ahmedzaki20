@@ -41,4 +41,4 @@
 ### 📫 Reach me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Zaki-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/ahmedmohamedzaki/)
-[![Email](https://img.shields.io/badge/Email-ahmedzaki695%40gmail.com-red?style=flat&logo=gmail)](ahmedzaki695@gmail.com)
+[![Email](https://img.shields.io/badge/Email-ahmedzaki695%40gmail.com-red?style=flat&logo=gmail)](mailto:ahmedzaki695@gmail.com)
